@@ -1,0 +1,130 @@
+body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #fff;
+      color: #000;
+    }
+
+    /* Navigation Bar */
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px;
+    }
+
+    .logo {
+      font-weight: bold;
+      font-size: 1.2em;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+    }
+
+    nav ul li {
+      font-size: 1em;
+    }
+
+    /* Button */
+    .btn-primary {
+      background-color: #5b36b1;
+      color: #fff;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 50px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    /* Main Section */
+    .main-section {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: center;
+      background-color: #3b007d;
+      border-radius: 5%;
+      padding: 40px 20px;
+      color: #fff;
+    }
+
+    .text-content {
+      flex: 1 1 300px;
+      max-width: 600px;
+      padding: 20px;
+      border-radius: 30px;
+    }
+
+    .text-content h1 {
+      font-size: 2em;
+      font-weight: bold;
+      margin-bottom: 20px;
+    }
+
+    .text-content p {
+      margin-bottom: 20px;
+     border-radius: 50px;
+    }
+
+    .buttons {
+      display: flex;
+      gap: 10px;
+      
+    }
+.buttons a:hover {
+  
+  cursor: pointer;
+}
+    /* Image mockup */
+    .image-mockup {
+      flex: 1 1 300px;
+      max-width: 400px;
+      padding: 20px;
+    }
+
+    .phone-image {
+      width: 100%;
+      max-width: 300px;
+      border-radius: 20px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    }
+
+    /* Footer Logos */
+    .span {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 40px;
+      padding: 20px 20px;
+      flex-wrap: wrap;
+    }
+
+    .span img {
+      max-height: 40px;
+      opacity: 0.7;
+      transition: opacity 0.3s;
+    }
+
+    .span img:hover {
+      opacity: 1;
+    }
+
+    /* Responsive adjustments */
+    @media(max-width: 768px) {
+      .main-section {
+        flex-direction: column;
+      }
+      .text-content, .image-mockup {
+        max-width: 100%;
+        text-align: center;
+      }
+      nav ul {
+        flex-direction: column;
+        align-items: flex-end;
+        gap: 10px;
+      }
+    }
+
